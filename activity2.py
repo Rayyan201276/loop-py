@@ -1,0 +1,14 @@
+#Input a word or sentence 
+string = input("Please enter your own string: ")
+
+string2 = ('')
+#loop for printing in reverse 
+for i in string:
+    string2 = i + string2
+
+
+print("\n The original string is: ", string)
+print(" The reversed string is: ", string2)
+
+if string == string2:
+    print(" The string is a palindrome")
